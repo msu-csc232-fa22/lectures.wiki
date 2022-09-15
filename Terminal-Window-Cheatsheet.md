@@ -8,4 +8,4 @@ Your terminal window is your view of the operating system's file system. It allo
 
 ```bash
 ls
-``
+```
