@@ -9,3 +9,13 @@ Your terminal window is your view of the operating system's file system. It allo
 ```bash
 ls
 ```
+
+## Mac Only: Open Finder
+
+You can easily open a Finder window into your current terminal directory with the following command. Again, this is for Mac users only.
+
+```bash
+open .
+```
+
+Please note the `.` at the end of the line that signifies the current directory.
