@@ -7,9 +7,9 @@ The phrase "The Big Five" refers to an important set of five methods that are pr
 The following method signatures assume we implementing a class named `Demo`.
 
 ```c++
-~Demo( ); // Destructor
-Demo( const Demo & src ); // Copy constructor
+~Demo( );                             // Destructor
+Demo( const Demo & src );             // Copy constructor
 Demo( Demo && src );                  // Move constructor
 Demo & operator=( const Demo & rhs ); // Copy assignment operator
-Demo & operator=( Demo && rhs ); // Move assignment operator
+Demo & operator=( Demo && rhs );      // Move assignment operator
 ```
