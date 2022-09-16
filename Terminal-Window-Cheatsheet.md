@@ -1,4 +1,6 @@
-# Terminal Window Cheatsheet
+# Fundamental Command Line Commands
+
+The "command line," or "terminal window," affords the programmer the opportunity execute commands that help facilitate the software development process.
 
 ## Navigation
 
