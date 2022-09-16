@@ -9,7 +9,7 @@ The following method signatures assume we implementing a class named `Demo`.
 ```c++
 ~Demo( ); // Destructor
 Demo( const Demo & src ); // Copy constructor
-Demo( Demo && src ); // Move constructor
+Demo( Demo && src );                  // Move constructor
 Demo & operator=( const Demo & rhs ); // Copy assignment operator
 Demo & operator=( Demo && rhs ); // Move assignment operator
 ```
